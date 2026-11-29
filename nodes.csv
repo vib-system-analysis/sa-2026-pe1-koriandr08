@@ -1,0 +1,11 @@
+id,label,inside
+Owner,Хозяин кота,yes
+Finder,Нашедший (прохожий),yes
+Volunteers,Волонтёры / модераторы,yes
+Shelter,Передержка / приют,yes
+Chats,Чаты Telegram/WhatsApp,yes
+VK,Группы VK,yes
+Paper,Бумажные объявления,yes
+Vet,Ветклиники,no
+JKH,ЖКХ / дворники,no
+Other,Сторонние чаты («Подслушано» и чаты ЖК),no
