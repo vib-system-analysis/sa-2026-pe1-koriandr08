@@ -1,0 +1,11 @@
+from\to,Owner,Finder,Volunteers,Shelter,Chats,VK,Paper,Vet,JKH,Other
+Owner,0,0,1,0,1,1,1,0,0,1
+Finder,0,0,1,1,1,1,0,1,0,1
+Volunteers,1,1,0,1,1,1,0,0,0,0
+Shelter,1,0,1,0,0,0,0,0,0,0
+Chats,1,1,1,0,0,0,0,0,0,0
+VK,1,1,1,0,0,0,0,0,0,0
+Paper,0,1,0,0,0,0,0,0,0,0
+Vet,0,0,1,0,0,0,0,0,0,0
+JKH,0,0,0,0,0,0,1,0,0,0
+Other,1,1,0,0,0,0,0,0,0,0
